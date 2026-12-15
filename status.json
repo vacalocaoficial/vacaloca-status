@@ -1,0 +1,17 @@
+{
+ "versao": 1,
+ "gerado_em": "2026-12-26T17:37:53-03:00",
+ "rodada_ok": true,
+ "qualidade_ok": true,
+ "ultima_execucao_ok": "2026-12-26T17:37:53-03:00",
+ "ultima_consulta_fontes_ok": "2026-12-26T17:36:51-03:00",
+ "ultima_alteracao_conteudo": "2026-12-26T17:37:53-03:00",
+ "ultima_integridade_publica_ok": "2026-12-26T17:37:53-03:00",
+ "ultima_releitura_completa": "2026-12-26T00:23:40-03:00",
+ "sha256_publico": "907ad896b245b528064cadcaec8a96e8696120943b3f5c269e464324d3662409",
+ "contagens": {
+  "linhas": 3099,
+  "grupos": 464,
+  "em_estoque": 1510
+ }
+}
